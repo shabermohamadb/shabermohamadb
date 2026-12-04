@@ -1,176 +1,161 @@
 <div align="center">
 
 <!-- ========================================================================= -->
-<!-- 1. HERO — SHABER MOHAMAD B.                                               -->
+<!-- SECTION A — HERO                                                          -->
 <!-- ========================================================================= -->
-<a href="https://shaber-portfolio-26bm-beta.vercel.app/">
-  <img src="assets/ivory-hero.svg" alt="SHABER MOHAMAD B. — Full-Stack Developer — I build digital things." width="100%" />
+<a href="https://shaber-portfolio-v2.vercel.app/">
+  <img src="assets/floz-hero.svg" alt="SHABER MOHAMAD B. — Full-Stack Developer" width="100%" />
 </a>
 
-<br/>
-
-<!-- EDITORIAL NAVIGATION FOLIO -->
 <p align="center">
-  <a href="https://shaber-portfolio-26bm-beta.vercel.app/"><b>Portfolio</b></a> &nbsp;&#8226;&nbsp;
-  <a href="https://github.com/shabermohamadb?tab=repositories"><b>Work</b></a> &nbsp;&#8226;&nbsp;
-  <a href="https://www.linkedin.com/in/b-shaber-mohamad-73a612318"><b>LinkedIn</b></a> &nbsp;&#8226;&nbsp;
-  <a href="mailto:shabermohamad.dev@gmail.com"><b>Email</b></a>
+  <a href="https://github.com/shabermohamadB"><b>GitHub</b></a>
+  &nbsp;&nbsp;&#8226;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/b-shaber-mohamad-73a612318"><b>LinkedIn</b></a>
+  &nbsp;&nbsp;&#8226;&nbsp;&nbsp;
+  <a href="https://shaber-portfolio-v2.vercel.app/"><b>Portfolio</b></a>
+  &nbsp;&nbsp;&#8226;&nbsp;&nbsp;
+  <a href="mailto:shabermohamad.ai25@stellamaryscoe.edu.in"><b>Email</b></a>
 </p>
 
-<img src="assets/ivory-divider.svg" alt="Rule" width="100%" />
+<img src="assets/floz-divider.svg" alt="Section Divider" width="100%" />
 
 </div>
 
-<br/>
-
 <!-- ========================================================================= -->
-<!-- 2. ABOUT (MAX 2 SHORT SENTENCES)                                          -->
+<!-- SECTION B & C & D — TWO-COLUMN DASHBOARD LAYOUT                           -->
 <!-- ========================================================================= -->
+<table width="100%">
+<tr>
+<td width="45%" valign="top">
 
-Full-stack engineer focusing on real-time distributed web systems, 3D spatial interfaces, and practical software tools. Currently pursuing B.Tech in Artificial Intelligence & Data Science at Stella Mary's College of Engineering.
+### About &amp; Education
 
-<br/>
-
-<!-- ========================================================================= -->
-<!-- 3. TECHNOLOGIES                                                           -->
-<!-- ========================================================================= -->
-
-<div align="center">
-  <img src="assets/ivory-tech.svg" alt="Verified Production Technologies" width="100%" />
-  <br/><br/>
-  <img src="assets/ivory-divider.svg" alt="Rule" width="100%" />
-</div>
-
-<br/>
-
-<!-- ========================================================================= -->
-<!-- 4. SELECTED WORK (4 VERIFIED PROJECTS GALLERY)                             -->
-<!-- ========================================================================= -->
-
-## Selected Work
-
-<br/>
-
-### 01 &#8212; CollabSpace
-*Real-time multi-user collaborative workspace with Socket.IO concurrency, threaded discussions, and contextual AI thread participation.*
-
-<div align="center">
-  <a href="https://github.com/shabermohamadb/collab-chat">
-    <img src="assets/gallery-collabspace.svg" alt="CollabSpace Architecture & Interface" width="100%" />
-  </a>
-</div>
-
-<p align="right">
-  <a href="https://github.com/shabermohamadb/collab-chat"><b>Source Code &amp; Architecture Documentation ↗</b></a>
-</p>
-
-<br/>
-
-### 02 &#8212; Floz Food Commerce
-*Production food commerce engine and administrative dispatch dashboard engineered for A-One Shawarma Spot.*
-
-<div align="center">
-  <a href="https://floz-food-ordering.vercel.app/">
-    <img src="assets/gallery-floz.svg" alt="Floz Food Commerce Order Ticket & Pipeline" width="100%" />
-  </a>
-</div>
-
-<p align="right">
-  <a href="https://floz-food-ordering.vercel.app/"><b>Live Commercial Demo ↗</b></a> &nbsp;&#8226;&nbsp;
-  <a href="https://github.com/shabermohamadb/floz-food-ordering"><b>Source Code ↗</b></a>
-</p>
-
-<br/>
-
-### 03 &#8212; Hidden Number 3D
-*Multiplayer 3D social deduction party game built with Three.js WebGL spatial rendering and cryptographic state verification.*
-
-<div align="center">
-  <a href="https://hidden-number.vercel.app/">
-    <img src="assets/gallery-hidden.svg" alt="Hidden Number 3D Wireframe Graphic" width="100%" />
-  </a>
-</div>
-
-<p align="right">
-  <a href="https://hidden-number.vercel.app/"><b>Live WebGL Application ↗</b></a> &nbsp;&#8226;&nbsp;
-  <a href="https://github.com/shabermohamadb/hidden-number"><b>Source Code ↗</b></a>
-</p>
-
-<br/>
-
-### 04 &#8212; CircuitX &#8212; AI PCB Designer
-*Desktop electronic design automation software for schematic capture, netlist validation, and automated trace routing in Python and PySide6.*
-
-<div align="center">
-  <a href="https://github.com/shabermohamadb/AI-Based-PCP-Design-Software">
-    <img src="assets/gallery-circuitx.svg" alt="CircuitX Schematic Capture & Trace Routing" width="100%" />
-  </a>
-</div>
-
-<p align="right">
-  <a href="https://github.com/shabermohamadb/AI-Based-PCP-Design-Software"><b>Source Code &amp; EDA Engine ↗</b></a>
-</p>
-
-<br/>
-
-<div align="center">
-  <img src="assets/ivory-divider.svg" alt="Rule" width="100%" />
-</div>
-
-<br/>
-
-<!-- ========================================================================= -->
-<!-- 5. GITHUB ACTIVITY                                                        -->
-<!-- ========================================================================= -->
-
-## Activity
-
-<div align="center">
-
-<!-- Contribution Snake Animation -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shabermohamadb/shabermohamadb/output/github-contribution-grid-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/shabermohamadb/shabermohamadb/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="100%" />
-</picture>
-
-<br/><br/>
-
-<!-- Contribution Streak Card -->
-<a href="https://github.com/shabermohamadb">
-  <img src="https://streak-stats.demolab.com?user=shabermohamadb&theme=transparent&hide_border=true&ring=1d4ed8&fire=1d4ed8&currStreakLabel=1d4ed8&sideLabels=71717a&dates=71717a" alt="GitHub Contribution Streak" width="500" />
+<a href="https://shaber-portfolio-v2.vercel.app/">
+  <img src="assets/floz-about-edu.svg" alt="About Me and Education — B.Tech AI & Data Science, Stella Mary's College of Engineering" width="100%" />
 </a>
 
 <br/><br/>
 
-<!-- Contribution Activity Graph -->
-<a href="https://github.com/shabermohamadb">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shabermohamadb&theme=github-compact&bg_color=f7f6f2&color=18181b&line=1d4ed8&point=1d4ed8&area=true&hide_border=true" alt="Contribution Velocity Graph" width="940" />
-</a>
+### Technical Stack
+
+<img src="assets/floz-tech-stack.svg" alt="Technical Stack" width="100%" />
 
 <br/><br/>
-<img src="assets/ivory-divider.svg" alt="Rule" width="100%" />
 
+### GitHub Statistics
+
+<div align="center">
+  <a href="https://github.com/shabermohamadB">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shabermohamadb&theme=github_dark" alt="GitHub Stats" width="100%" />
+  </a>
+  <br/><br/>
+  <a href="https://github.com/shabermohamadB">
+    <img src="https://streak-stats.demolab.com?user=shabermohamadb&background=101B2B&border=20344D&stroke=20344D&ring=168BFF&fire=40B5FF&currStreakNum=F4F7FC&sideNums=F4F7FC&currStreakLabel=40B5FF&sideLabels=AAB7C9&dates=AAB7C9&hide_border=false" alt="GitHub Contribution Streak" width="100%" />
+  </a>
+</div>
+
+</td>
+<td width="55%" valign="top">
+
+### Featured Projects
+
+<a href="https://floztech.in/">
+  <img src="assets/card-floz-tech.svg" alt="FLOZ Tech" width="100%" />
+</a>
+<p align="right">
+  <a href="https://floztech.in/"><b>Live Site ↗</b></a> &nbsp;&#8226;&nbsp;
+  <a href="https://shaber-portfolio-v2.vercel.app/work/floz-tech.html"><b>Case Study ↗</b></a>
+</p>
+
+<a href="https://github.com/shabermohamadb/AI-Based-PCP-Design-Software">
+  <img src="assets/card-floz-eca.svg" alt="FLOZ ECA" width="100%" />
+</a>
+<p align="right">
+  <a href="https://github.com/shabermohamadb/AI-Based-PCP-Design-Software"><b>Repository ↗</b></a> &nbsp;&#8226;&nbsp;
+  <a href="https://shaber-portfolio-v2.vercel.app/work/floz-eca.html"><b>Case Study ↗</b></a>
+</p>
+
+<a href="https://github.com/shabermohamadb/al-ameen-automation">
+  <img src="assets/card-al-ameen.svg" alt="Al Ameen Automation" width="100%" />
+</a>
+<p align="right">
+  <a href="https://github.com/shabermohamadb/al-ameen-automation"><b>Repository ↗</b></a> &nbsp;&#8226;&nbsp;
+  <a href="https://al-ameen-automation.vercel.app/"><b>Live Demo ↗</b></a>
+</p>
+
+<a href="https://github.com/shabermohamadb/mi-lifestyle-marketing">
+  <img src="assets/card-mi-lifestyle.svg" alt="Mi Lifestyle Marketing" width="100%" />
+</a>
+<p align="right">
+  <a href="https://github.com/shabermohamadb/mi-lifestyle-marketing"><b>Repository ↗</b></a> &nbsp;&#8226;&nbsp;
+  <a href="https://mi-lifestyle-marketing.vercel.app/"><b>Live Demo ↗</b></a>
+</p>
+
+<a href="https://github.com/shabermohamadb/DrawRealm">
+  <img src="assets/card-drawrealm.svg" alt="DrawRealm" width="100%" />
+</a>
+<p align="right">
+  <a href="https://github.com/shabermohamadb/DrawRealm"><b>Repository ↗</b></a> &nbsp;&#8226;&nbsp;
+  <a href="https://drawrealm.onrender.com/"><b>Live Demo ↗</b></a>
+</p>
+
+<a href="https://github.com/Byte-Bash-Blitz/BeeLert">
+  <img src="assets/card-discord-bots.svg" alt="Discord Bots — BeeLert & BashEye" width="100%" />
+</a>
+<p align="right">
+  <a href="https://github.com/Byte-Bash-Blitz/BeeLert"><b>BeeLert ↗</b></a> &nbsp;&#8226;&nbsp;
+  <a href="https://github.com/Byte-Bash-Blitz/BashEye"><b>BashEye ↗</b></a>
+</p>
+
+<br/>
+
+### Contribution Activity
+
+<div align="center">
+  <a href="https://github.com/shabermohamadB">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shabermohamadb&theme=github_dark" alt="GitHub Contribution Graph" width="100%" />
+  </a>
+  <br/><br/>
+  <img src="https://raw.githubusercontent.com/shabermohamadb/shabermohamadb/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
 </div>
 
 <br/>
 
-<!-- ========================================================================= -->
-<!-- 6. SIGNATURE FOOTER                                                       -->
-<!-- ========================================================================= -->
+### Most Used Languages
 
 <div align="center">
-  <a href="https://shaber-portfolio-26bm-beta.vercel.app/">
-    <img src="assets/ivory-footer.svg" alt="BUILT WITH CURIOSITY." width="100%" />
+  <a href="https://github.com/shabermohamadB">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shabermohamadb&theme=github_dark" alt="Most Used Languages" width="100%" />
   </a>
+</div>
 
-  <br/><br/>
+</td>
+</tr>
+</table>
 
-  <p align="center">
-    <a href="https://shaber-portfolio-26bm-beta.vercel.app/"><b>Portfolio</b></a> &nbsp;&#8226;&nbsp;
-    <a href="https://www.linkedin.com/in/b-shaber-mohamad-73a612318"><b>LinkedIn</b></a> &nbsp;&#8226;&nbsp;
-    <a href="https://github.com/shabermohamadb"><b>GitHub</b></a> &nbsp;&#8226;&nbsp;
-    <a href="mailto:shabermohamad.dev@gmail.com"><b>Email</b></a>
-  </p>
+<!-- ========================================================================= -->
+<!-- SECTION E — FOOTER                                                        -->
+<!-- ========================================================================= -->
+<div align="center">
 
-  <sub>SHABER MOHAMAD B. &#8226; TAMIL NADU, INDIA</sub>
+<img src="assets/floz-divider.svg" alt="Section Divider" width="100%" />
+
+<br/>
+
+<a href="https://shaber-portfolio-v2.vercel.app/">
+  <img src="assets/floz-footer.svg" alt="SHABER MOHAMAD B. — Full-Stack Developer" width="100%" />
+</a>
+
+<br/>
+
+<p align="center">
+  <a href="https://github.com/shabermohamadB"><b>GitHub</b></a>
+  &nbsp;&nbsp;&#8226;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/b-shaber-mohamad-73a612318"><b>LinkedIn</b></a>
+  &nbsp;&nbsp;&#8226;&nbsp;&nbsp;
+  <a href="https://shaber-portfolio-v2.vercel.app/"><b>Portfolio</b></a>
+  &nbsp;&nbsp;&#8226;&nbsp;&nbsp;
+  <a href="mailto:shabermohamad.ai25@stellamaryscoe.edu.in"><b>Email</b></a>
+</p>
+
 </div>

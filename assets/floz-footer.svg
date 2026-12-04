@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" fill="none">
+  <defs>
+    <linearGradient id="footGrad" x1="0" y1="0" x2="1200" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050B14"/>
+      <stop offset="50%" stop-color="#101B2B"/>
+      <stop offset="100%" stop-color="#050B14"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="108" rx="14" fill="url(#footGrad)" stroke="#20344D" stroke-width="1.5"/>
+
+  <!-- Minimal FLOZ Geometric Accent Left -->
+  <g transform="translate(46, 55)">
+    <polygon points="-14,-16 14,-16 8,-7 -6,-7 -6,-1 8,-1 3,7 -6,7 -6,18 -14,18" fill="#168BFF"/>
+    <circle cx="14" cy="-16" r="2.5" fill="#40B5FF"/>
+  </g>
+
+  <!-- Center Statement -->
+  <text x="600" y="48" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.8" fill="#F4F7FC">SHABER MOHAMAD B.  ·  FULL-STACK DEVELOPER</text>
+  <text x="600" y="72" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace" font-size="12" fill="#AAB7C9">Building scalable web experiences, one commit at a time.</text>
+
+  <!-- Minimal Animated Pulse Dot Right -->
+  <g transform="translate(1140, 55)">
+    <circle cx="0" cy="0" r="12" stroke="#20344D" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="4" fill="#40B5FF">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

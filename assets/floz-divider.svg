@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" fill="none">
+  <line x1="0" y1="12" x2="1200" y2="12" stroke="#20344D" stroke-width="1"/>
+  <rect x="0" y="11" width="180" height="2" rx="1" fill="#168BFF" opacity="0.85">
+    <animate attributeName="x" values="-180;1200" dur="5.5s" repeatCount="indefinite"/>
+  </rect>
+  <polygon points="600,6 606,12 600,18 594,12" fill="#101B2B" stroke="#40B5FF" stroke-width="1.4"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="270" viewBox="0 0 520 270" fill="none">
+  <rect x="1" y="1" width="518" height="268" rx="12" fill="#101B2B" stroke="#20344D" stroke-width="1.5"/>
+  <!-- Top Accent Bar -->
+  <rect x="24" y="1" width="90" height="3" rx="1.5" fill="#168BFF"/>
+
+  <!-- About Me -->
+  <text x="24" y="34" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2" fill="#40B5FF">01 // ABOUT ME</text>
+  <text x="24" y="64" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" fill="#F4F7FC">Full-stack developer focused on scalable web platforms,</text>
+  <text x="24" y="86" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" fill="#F4F7FC">real-time multiplayer systems, and practical automation.</text>
+  <text x="24" y="112" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#AAB7C9">Founder of FLOZ Tech — shipping production client apps,</text>
+  <text x="24" y="132" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#AAB7C9">Discord community bots, and AI-assisted desktop tools.</text>
+
+  <!-- Inner Divider -->
+  <line x1="24" y1="154" x2="496" y2="154" stroke="#20344D" stroke-width="1"/>
+
+  <!-- Education Highlight -->
+  <text x="24" y="180" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2" fill="#40B5FF">02 // EDUCATION</text>
+  <rect x="24" y="194" width="472" height="54" rx="8" fill="#0B1422" stroke="#20344D" stroke-width="1"/>
+  <!-- Graduation Cap Icon -->
+  <g transform="translate(40, 210)" stroke="#40B5FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <polygon points="12,2 24,8 12,14 0,8"/>
+    <path d="M4,10.5 V17 C4,19.5 7.5,21 12,21 C16.5,21 20,19.5 20,17 V10.5"/>
+  </g>
+  <text x="78" y="217" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F4F7FC">B.Tech in AI &amp; Data Science</text>
+  <text x="78" y="236" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#AAB7C9">Stella Mary&apos;s College of Engineering</text>
+</svg>
